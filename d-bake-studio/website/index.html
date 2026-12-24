@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20130e">
+  <title>D Bake Studio — Concept Artisan Bakery</title>
+  <meta name="description" content="A concept portfolio homepage for D Bake Studio, a contemporary artisan bakery imagined in Copenhagen.">
+  <link rel="stylesheet" href="styles.css">
+  <noscript><style>.hero__video { display: none; }</style></noscript>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <a class="wordmark" href="#top" aria-label="D Bake Studio, back to top">
+      <span class="wordmark__d" aria-hidden="true">D</span>
+      <span class="wordmark__text">Bake<br>Studio</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation">
+        <span class="nav-toggle__label" aria-hidden="true">Menu</span>
+        <span class="nav-toggle__icon" aria-hidden="true"><span></span><span></span></span>
+      </button>
+      <ul class="nav-list" id="primary-menu">
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#visit">Visit Us</a></li>
+      </ul>
+    </nav>
+
+    <a class="header-cta" href="#featured">
+      See the menu
+      <span class="sr-only"> — bakery menu preview</span>
+      <span aria-hidden="true">↗</span>
+    </a>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__media" aria-hidden="true">
+        <!-- Active hero background video. hero-bread.jpg is the poster and fallback still. -->
+        <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="../assets/images/hero-bread.jpg">
+          <source src="../assets/images/hero-bakery-concept.mp4" type="video/mp4">
+        </video>
+        <img class="hero__still" src="../assets/images/hero-bread.jpg" alt="" fetchpriority="high" decoding="async">
+      </div>
+
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <button class="hero__motion-toggle" type="button" hidden>
+        <span class="hero__motion-icon" aria-hidden="true"></span>
+        <span class="hero__motion-label">Pause motion</span>
+      </button>
+
+      <div class="hero__frame" aria-hidden="true">
+        <span class="hero__frame-corner hero__frame-corner--tl"></span>
+        <span class="hero__frame-corner hero__frame-corner--tr"></span>
+        <span class="hero__frame-corner hero__frame-corner--bl"></span>
+        <span class="hero__frame-corner hero__frame-corner--br"></span>
+        <svg class="hero__emblem" viewBox="0 0 120 40" role="presentation">
+          <path d="M2 31 C24 31, 26 9, 51 9 S76 31, 100 15 C109 10, 115 9, 118 9"/>
+        </svg>
+      </div>
+
+      <div class="hero__content">
+        <p class="eyebrow">Copenhagen · concept bakery</p>
+        <h1 id="hero-title">Good bread,<br><em>gently made.</em></h1>
+        <p class="hero__lede">A quiet, contemporary bakery imagined for everyday rituals — dough, warmth and a place to pause.</p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#featured">See the menu</a>
+          <a class="button button--ghost" href="#story">Read our story</a>
+        </div>
+      </div>
+
+      <p class="hero__index" aria-hidden="true"><span>01</span><span>Everyday baking</span></p>
+      <p class="hero__note">Concept demo · placeholder hero footage, pending source and licence verification</p>
+    </section>
+
+    <section class="section featured" id="featured" aria-labelledby="featured-title">
+      <div class="section__inner">
+        <div class="section__head">
+          <p class="kicker">01 / Curated selection</p>
+          <h2 id="featured-title">A few things, <em>made with care.</em></h2>
+          <p class="section__intro">Concept items below are placeholders. Replace with approved product names, descriptions and imagery before publication.</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <figure class="product-card__media">
+              <img src="../assets/images/product-loaf.jpg" alt="Rustic sourdough loaves on a dark wooden surface, concept product photo" loading="lazy" decoding="async" width="900" height="675">
+              <span class="product-card__index" aria-hidden="true">01</span>
+            </figure>
+            <div class="product-card__body">
+              <p class="product-card__tag">Concept item</p>
+              <h3>The everyday loaf</h3>
+              <p>Placeholder description: add an approved item name and one plain-language line.</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <figure class="product-card__media">
+              <img src="../assets/images/product-pastry.jpg" alt="Freshly baked butter pastries in warm light, concept product photo" loading="lazy" decoding="async" width="900" height="675">
+              <span class="product-card__index" aria-hidden="true">02</span>
+            </figure>
+            <div class="product-card__body">
+              <p class="product-card__tag">Concept item</p>
+              <h3>A morning pastry</h3>
+              <p>Placeholder description: add an approved item name and one plain-language line.</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <figure class="product-card__media">
+              <img src="../assets/images/product-seasonal.jpg" alt="Assorted artisan baked goods arranged on a bakery table, concept product photo" loading="lazy" decoding="async" width="900" height="675">
+              <span class="product-card__index" aria-hidden="true">03</span>
+            </figure>
+            <div class="product-card__body">
+              <p class="product-card__tag">Concept item</p>
+              <h3>Seasonal selection</h3>
+              <p>Placeholder description: wording stays neutral until the real range is confirmed.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section introduction" id="introduction" aria-labelledby="introduction-title">
+      <div class="section__inner introduction__grid">
+        <div class="introduction__mark" aria-hidden="true">
+          <svg viewBox="0 0 120 40"><path d="M2 31 C24 31, 26 9, 51 9 S76 31, 100 15 C109 10, 115 9, 118 9"/></svg>
+          <span>Quiet counter</span>
+        </div>
+        <div>
+          <p class="kicker">02 / The counter</p>
+          <h2 id="introduction-title">Simple baking, <em>considered.</em></h2>
+          <p>D Bake Studio is a fictional bakery created for this portfolio. The concept pairs an editorial sense of calm with the warmth of a neighbourhood counter.</p>
+          <p>No address, hours, prices, awards or product claims are presented as real. Every practical detail is left clearly marked for approved information.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section story" id="story" aria-labelledby="story-title">
+      <div class="section__inner story__grid">
+        <figure class="story__media">
+          <img src="../assets/images/story-process.jpg" alt="Baker shaping dough by hand on a floured work surface, concept process photo" loading="lazy" decoding="async" width="1200" height="1500">
+          <figcaption class="story__caption">Concept process image · placeholder for approved bakery photography</figcaption>
+        </figure>
+        <div class="story__content">
+          <p class="kicker">03 / Our Story</p>
+          <p class="story__statement" id="story-title">A neighbourhood bakery, <em>imagined with warmth and restraint.</em></p>
+          <div class="story__body">
+            <p>This story section is deliberately short. It explains the idea without inventing a founding date, family history, sourcing claim or award.</p>
+            <p>The visual rhythm comes from typography, a fine editorial frame and one curvilinear score mark — a quiet signature rather than a literal bread icon.</p>
+            <a class="text-link" href="#featured">Explore the concept menu <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-cta" id="menu-cta" aria-labelledby="menu-title">
+      <div class="section__inner menu-cta__inner">
+        <p class="kicker">04 / Menu</p>
+        <h2 id="menu-title">Today, <em>kept simple.</em></h2>
+        <p>Browse the curated concept selection above. Real items, prices and availability require founder approval before this demo becomes a live site.</p>
+        <a class="button button--light" href="#featured">See the menu</a>
+      </div>
+    </section>
+
+    <section class="section visit" id="visit" aria-labelledby="visit-title">
+      <div class="section__inner visit__layout">
+        <figure class="visit__media">
+          <img src="../assets/images/visit-interior.jpg" alt="Warm bakery cafe interior with seating and natural light, concept atmosphere photo" loading="lazy" decoding="async" width="1200" height="1500">
+          <figcaption class="visit__caption">Concept atmosphere image · not the real D Bake Studio location</figcaption>
+        </figure>
+
+        <div class="visit__content">
+          <div class="section__head visit__head">
+            <p class="kicker">05 / Visit Us</p>
+            <h2 id="visit-title">Come by, <em>when details are real.</em></h2>
+            <p class="section__intro">Practical information is shown as placeholders so nothing fictional is mistaken for verified business data.</p>
+          </div>
+
+          <dl class="visit__details">
+            <div>
+              <dt>Address</dt>
+              <dd>[Address placeholder — add verified address]</dd>
+            </div>
+            <div>
+              <dt>Opening hours</dt>
+              <dd>[Opening hours placeholder]</dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd>[Email placeholder — no live link until verified]</dd>
+            </div>
+            <div>
+              <dt>Phone</dt>
+              <dd>[Phone placeholder]</dd>
+            </div>
+          </dl>
+
+          <p class="visit__map">[Map link placeholder — add a verified destination after approval. No embed is used.]</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section__inner">
+      <div class="footer__top">
+        <a class="wordmark wordmark--footer" href="#top" aria-label="D Bake Studio, back to top">
+          <span class="wordmark__d" aria-hidden="true">D</span>
+          <span class="wordmark__text">Bake<br>Studio</span>
+        </a>
+        <p>A concept artisan bakery, imagined in Copenhagen.</p>
+      </div>
+
+      <div class="footer__grid">
+        <div>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="#featured">Featured</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#menu-cta">Menu</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Practical</h2>
+          <ul>
+            <li><a href="#visit">Visit Us</a></li>
+            <li><a href="#introduction">The counter</a></li>
+            <li><a href="#top">Back to top</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Status</h2>
+          <p>Concept portfolio project. Not a commissioned client website. No real business details are published.</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__notice">No testimonials, ratings, achievements, prices or live contact details are included.</p>
+        <p>© <span id="year">2026</span> D Bake Studio concept</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
